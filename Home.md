@@ -4,7 +4,7 @@ Sway wiki. Work in progress. Contribute improvements, please.
 
 ### Insert any question here
 
-Update both sway and wlc and then try again.
+Update both sway and wlc and then try again. Look through [known issues](https://github.com/SirCmpwn/sway/issues) in sway. Look through [known issues](https://github.com/Cloudef/wlc/issues) in wlc.
 
 ### Why can't I run anything?
 
