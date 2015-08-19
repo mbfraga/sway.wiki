@@ -17,3 +17,7 @@ Are you running sway on top of X11, with i3 already running? i3 will intercept a
 ### Why can't I move my mouse to my other monitor?
 
 Cause wlc [doesn't support that yet](https://github.com/Cloudef/wlc/issues/32). However, workspaces are available on those monitors. Use your usual key bindings to switch to them and the mouse will follow.
+
+### Why the trippy background? Alternatively, why is sway slow?
+
+wlc does this. It can be turned off by setting WLC_BG to "0". Sorry, you can't use a custom wallpaper yet.
