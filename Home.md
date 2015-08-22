@@ -1,5 +1,14 @@
 Sway wiki. Work in progress. Contribute improvements, please.
 
+## Differences from i3
+
+Several i3 features [remain to be implemented](https://github.com/SirCmpwn/sway/issues/2).
+
+* Runs on Wayland (duh)
+* You can use your `floating_modifier` to resize and move tiled windows
+* The features of the i3-gaps patches are supported on sway
+* Sway handles things like output configuration (rather than something like xrandr)
+
 ## FAQ
 
 ### Insert any question here
