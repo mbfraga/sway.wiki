@@ -16,6 +16,10 @@ Several i3 features [remain to be implemented](https://github.com/SirCmpwn/sway/
 
 Update both sway and wlc and then try again. Look through [known issues](https://github.com/SirCmpwn/sway/issues) in sway. Look through [known issues](https://github.com/Cloudef/wlc/issues) in wlc.
 
+### Insert any question here, and I use Nvidia
+
+You have to use noveau.
+
 ### Why can't I run anything?
 
 Are you trying to run x applications? You probably don't have xwayland installed.
