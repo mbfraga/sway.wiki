@@ -20,6 +20,12 @@ Update both sway and wlc and then try again. Look through [known issues](https:/
 
 You have to use noveau.
 
+### Enable logging
+
+    sway -d 2> ~/sway.log
+
+Upload this file to a pastebin and include it in bug reports, requests for support, etc.
+
 ### Why can't I run anything?
 
 Are you trying to run x applications? You probably don't have xwayland installed.
