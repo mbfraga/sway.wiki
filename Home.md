@@ -20,18 +20,15 @@ Update both sway and wlc and then try again. Look through [known issues](https:/
 
 You have to use noveau.
 
-### Insert any question here, and I haven't read the man page
-
-Well, what are you waiting for?
-
-    man sway
-    man 5 sway
-
 ### Enable logging
 
     sway -d 2> ~/sway.log
 
 Upload this file to a pastebin and include it in bug reports, requests for support, etc.
+
+### How do I configure multihead?
+
+If you have several displays, you can configure them in your sway config file using the `output` command. `man 5 sway` and look for `output`.
 
 ### Why can't I run anything?
 
