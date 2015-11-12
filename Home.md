@@ -20,6 +20,13 @@ Update both sway and wlc and then try again. Look through [known issues](https:/
 
 You have to use noveau.
 
+### Insert any question here, and I haven't read the man page
+
+Well, what are you waiting for?
+
+    man sway
+    man 5 sway
+
 ### Enable logging
 
     sway -d 2> ~/sway.log
