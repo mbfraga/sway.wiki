@@ -46,7 +46,3 @@ It is also possble to set other options known from ```setxkbmap``` with ```XKB_D
 ### Why the trippy background? Alternatively, why is sway slow?
 
 wlc does this. It can be turned off by setting WLC_BG to "0". Sorry, you can't use a custom wallpaper yet.
-
-### Installing on debian stable
-
-A user has created a proof-of-concept [sway install script](https://gist.github.com/nathanross/c962de32be11a93d0444) for debian stable (8.x, also known as debian "Jessie") which can be viewed as a walkthrough of how one can get Sway working on debian. Although it can be run as as script, please keep in mind this script is not maintained by the Sway project.
