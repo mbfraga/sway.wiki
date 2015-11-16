@@ -49,4 +49,4 @@ wlc does this. It can be turned off by setting WLC_BG to "0". Sorry, you can't u
 
 ### How do I install on debian/ubuntu
 
-A user has created a [sway install script](https://gist.github.com/nathanross/c962de32be11a93d0444) for debian stable (8.x, also known as debian "Jessie"), it's suggested that you only run it if you are familiar with bash and have reviewed the script in detail to understand what it is doing - it may be better to treat it as a guide to the commands necessary to get Sway running. This script is not maintained by the Sway project.
+A user has created a [sway install script](https://gist.github.com/nathanross/c962de32be11a93d0444) for debian stable (8.x, also known as debian "Jessie"), it's suggested that you only run it if you are familiar with bash and have reviewed the script in detail to understand what it is doing - it may be better to treat it as a walkthrough of the commands necessary to get Sway running. This script is not maintained by the Sway project.
