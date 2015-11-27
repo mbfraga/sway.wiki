@@ -46,3 +46,7 @@ It is also possble to set other options known from ```setxkbmap``` with ```XKB_D
 ### How do I set my wallpaper? feh doesn't work!
 
 See output configuration options in `man 5 sway`. tl;dr: `output HDMI-A-1 bg ~/wallpaper.png stretch`
+
+### How do I take a screenshot?
+
+Read `man swaygrab`.
