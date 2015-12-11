@@ -18,7 +18,7 @@ Update both sway and wlc and then try again. Look through [known issues](https:/
 
 ### Insert any question here, and I use Nvidia
 
-You have to use noveau.
+You have to use Nouveau.
 
 ### Enable logging
 
