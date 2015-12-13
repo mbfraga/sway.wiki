@@ -8,7 +8,6 @@ Several i3 features [remain to be implemented](https://github.com/SirCmpwn/sway/
 * You can use your `floating_modifier` to resize and move tiled windows
 * The features of the i3-gaps patches are supported on sway
 * Sway handles things like output configuration (rather than something like xrandr)
-* All commands can be used at runtime via swaymsg/i3-msg (including bindsym)
 
 ## FAQ
 
