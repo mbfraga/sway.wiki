@@ -25,6 +25,14 @@ You have to use Nouveau.
 
 Upload this file to a pastebin and include it in bug reports, requests for support, etc.
 
+### How do I configure sway?
+```shell
+mkdir -p ~/.config/sway
+cp /etc/sway/config ~/.config/sway/
+$EDITOR ~/.config/sway/config
+```
+
+
 ### How do I configure multihead?
 
 If you have several displays, you can configure them in your sway config file using the `output` command. `man 5 sway` and look for `output`.
@@ -52,7 +60,7 @@ Read `man swaygrab`.
 
 ### How do I configure swaybar?
 Add a `bar` section to your config:
-```bash
+```shell
 # swaybar
 bar {
 
