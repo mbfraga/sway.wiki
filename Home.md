@@ -49,3 +49,12 @@ See output configuration options in `man 5 sway`. tl;dr: `output HDMI-A-1 bg ~/w
 ### How do I take a screenshot?
 
 Read `man swaygrab`.
+
+### How do I configure swaybar?
+Add a `bar` section to your config:
+```bash
+# swaybar
+bar {
+
+}
+```
