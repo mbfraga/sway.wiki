@@ -31,6 +31,7 @@ mkdir -p ~/.config/sway
 cp /etc/sway/config ~/.config/sway/
 $EDITOR ~/.config/sway/config
 ```
+Read `man 5 sway` for more information about the config.
 
 
 ### How do I configure multihead?
