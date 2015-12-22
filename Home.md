@@ -68,3 +68,5 @@ bar {
 }
 ```
 See also: [Configuring i3bar](https://i3wm.org/docs/userguide.html#_configuring_i3bar) and [i3bar compatibility](https://github.com/SirCmpwn/sway/issues/343).
+
+### Does swaylock work?  How do I configure it?
