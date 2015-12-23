@@ -67,4 +67,7 @@ bar {
 
 }
 ```
+
+###How do I change my keyboard layout?
+
 See also: [Configuring i3bar](https://i3wm.org/docs/userguide.html#_configuring_i3bar) and [i3bar compatibility](https://github.com/SirCmpwn/sway/issues/343).
