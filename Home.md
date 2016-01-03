@@ -72,7 +72,7 @@ See also: [Configuring i3bar](https://i3wm.org/docs/userguide.html#_configuring_
 ### My favorite application isn't displayed right, how can I fix this?
 
 #### X-applications
-* [Debugging wrong displayed X-applications](https://github.com/SirCmpwn/sway/wiki/Debugging-wrong-displayed-X-applications)
+* [Debugging wrongly displayed X-applications](https://github.com/SirCmpwn/sway/wiki/Debugging-wrongly-displayed-X-applications)
 
 
 #### Disabling client-side GTK3 decorations
