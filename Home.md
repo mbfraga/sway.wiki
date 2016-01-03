@@ -67,11 +67,16 @@ bar {
 
 }
 ```
-
-### How do I remove client side decorations from gtk?
-Try either of the following
-* Install a patched GTK which removes CSD by default (check out what your distro offers)
-* Patch the application to remove decorations. See [gtk_window_set_decorated](https://developer.gnome.org/gtk3/stable/GtkWindow.html#gtk-window-set-decorated)
-* Make an upstream pull-request, that makes decorations optional at runtime
-
 See also: [Configuring i3bar](https://i3wm.org/docs/userguide.html#_configuring_i3bar) and [i3bar compatibility](https://github.com/SirCmpwn/sway/issues/343).
+
+### My favorite application isn't displayed right, how can I fix this?
+
+#### X-applications
+* [Debugging wrong displayed X-applications](https://github.com/SirCmpwn/sway/wiki/Debugging-wrong-displayed-X-applications)
+
+
+#### Disabling client-side GTK3 decorations
+Try one of the following:
+* Install a patched GTK3 which removes *CSD* by default (check out what your distro offers; [AUR](https://aur.archlinux.org/packages/?K=gtk3%20csd))
+* Patch the application to remove decorations. See [gtk_window_set_decorated](https://developer.gnome.org/gtk3/stable/GtkWindow.html#gtk-window-set-decorated)
+* Make an upstream pull-request, that makes decorations optional at runtime.
