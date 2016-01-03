@@ -72,5 +72,6 @@ bar {
 Try either of the following
 * Install a patched GTK which removes CSD by default (check out what your distro offers)
 * Patch the application to remove decorations. See [gtk_window_set_decorated](https://developer.gnome.org/gtk3/stable/GtkWindow.html#gtk-window-set-decorated)
+* Make an upstream pull-request, that makes decorations optional at runtime
 
 See also: [Configuring i3bar](https://i3wm.org/docs/userguide.html#_configuring_i3bar) and [i3bar compatibility](https://github.com/SirCmpwn/sway/issues/343).
