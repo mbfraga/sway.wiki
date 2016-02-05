@@ -2,7 +2,8 @@ These guides are user-contributed and not supported by SirCmpwn. For officially 
 
 ## Debian
 
-[Sway install script](https://gist.github.com/nathanross/c962de32be11a93d0444) for Debian 8 stable (Jessie).
+[Sway install script](https://gist.github.com/nathanross/c962de32be11a93d0444) for Debian 8 stable (Jessie).   
+[Installation guide](https://github.com/SirCmpwn/sway/wiki/Debian-installation-guide) for Debian 8 testing (Stretch).
 
 ## NixOs
 
