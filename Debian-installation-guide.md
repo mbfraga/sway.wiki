@@ -39,7 +39,7 @@ sudo make install
 
 Now we can run 'sway' inside an active X session to try it out!
 
-To prevent your desktop environment from starting up on boot you'll need to disable the Systemd target that starts it.[This article](https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal) is good reading material to learn more about the following commands.
+To prevent your desktop environment from starting up on boot you'll need to disable the Systemd target that starts it. [This article](https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal) is good reading material to learn more about the following commands.
 
 First let's require some information about our system:
 ````
