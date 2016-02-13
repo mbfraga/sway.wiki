@@ -92,3 +92,16 @@ Try one of the following:
 * Install a patched GTK3 which removes *CSD* by default (check out what your distro offers; [AUR](https://aur.archlinux.org/packages/?K=gtk3%20csd))
 * Patch the application to remove decorations. See [gtk_window_set_decorated](https://developer.gnome.org/gtk3/stable/GtkWindow.html#gtk-window-set-decorated)
 * Make an upstream pull-request, that makes decorations optional at runtime.
+
+#### Build sway against local wlc
+
+* Build wlc as described [here](https://github.com/Cloudef/wlc#building)
+* Inside your sway source folder, tell `cmake` to build against your local version of wlc.
+
+```bash
+# build sway
+$ cmake \
+    -DWLC_LIBRARIES=path/to/wlc/target/src/libwlc.so \
+    -DWLC_INCLUDE_DIRS=path/to/wlc/include .
+$ make
+```
