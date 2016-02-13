@@ -93,7 +93,7 @@ Try one of the following:
 * Patch the application to remove decorations. See [gtk_window_set_decorated](https://developer.gnome.org/gtk3/stable/GtkWindow.html#gtk-window-set-decorated)
 * Make an upstream pull-request, that makes decorations optional at runtime.
 
-#### Build sway against local wlc
+### Build sway against local wlc
 
 * Build wlc as described [here](https://github.com/Cloudef/wlc#building)
 * Inside your sway source folder, tell `cmake` to build against your local version of wlc.
