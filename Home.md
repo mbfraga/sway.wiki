@@ -11,6 +11,7 @@ Several i3 features [remain to be implemented](https://github.com/SirCmpwn/sway/
 * Sway supports multiple non-modifier keys when assigning key bindings
 * Sway handles your wallpaper
 * Sway handles input configuration (man sway-input)
+* Sway is documented through man pages, rather than the website
 
 ## FAQ
 
