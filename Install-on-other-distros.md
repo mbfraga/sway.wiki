@@ -1,4 +1,4 @@
-These guides are user-contributed and not supported by SirCmpwn. For officially supported packages, see README.md. Carefully read any scripts before using them to install sway.
+**These guides are user-contributed and not supported by SirCmpwn. For officially supported packages, see README.md. Carefully read any scripts before using them to install sway.**
 
 ## Debian
 
