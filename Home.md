@@ -14,7 +14,7 @@ Several i3 features [remain to be implemented](https://github.com/SirCmpwn/sway/
 
 ### Insert any question here
 
-Update both sway and wlc and then try again. Look through [known issues](https://github.com/SirCmpwn/sway/issues) in sway. Look through [known issues](https://github.com/Cloudef/wlc/issues) in wlc.
+Update both sway and wlc and then try again. Look through [known issues](https://github.com/SirCmpwn/sway/issues) in sway. Look through [known issues](https://github.com/Cloudef/wlc/issues) in wlc. Did you read the man pages? We ship detailed man pages, start with `man sway`.
 
 ### Insert any question here, and I use Nvidia
 
