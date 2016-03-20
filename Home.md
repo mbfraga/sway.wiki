@@ -9,6 +9,8 @@ Several i3 features [remain to be implemented](https://github.com/SirCmpwn/sway/
 * The features of the i3-gaps patches are supported on sway
 * Sway handles things like output configuration (rather than something like xrandr)
 * Sway supports multiple non-modifier keys when assigning key bindings
+* Sway handles your wallpaper
+* Sway handles input configuration (man sway-input)
 
 ## FAQ
 
