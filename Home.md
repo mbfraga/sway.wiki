@@ -53,7 +53,14 @@ Are you running sway on top of X11, with i3 already running? i3 will intercept a
 ### Why is my keyboard layout wrong?
 
 You have to set the keyboard layout before starting sway, e.g. ```XKB_DEFAULT_LAYOUT=de sway```  
-It is also possible to set other options known from ```setxkbmap``` with ```XKB_DEFAULT_{MODEL,LAYOUT,VARIANT,OPTIONS}```.
+It is also possible to set other options known from ```setxkbmap``` with the environment variables ```XKB_DEFAULT_MODEL```, ```XKB_DEFAULT_LAYOUT```, ```XKB_DEFAULT_VARIANT```, ```XKB_DEFAULT_OPTIONS```. 
+This example enables switching between the american layout, and the german layout without dead keys with ```Alt-Shift```.
+```
+export XKB_DEFAULT_LAYOUT=us,de
+export XKB_DEFAULT_VARIANT=,nodeadkeys
+export XKB_DEFAULT_OPTIONS=grp:alt_shift_toggle
+sway
+```
 
 ### How do I set my wallpaper? feh doesn't work!
 
