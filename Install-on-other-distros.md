@@ -12,3 +12,15 @@ Sway will only be pushed to nixpkgs when done. Until then, you can still compile
 
 [wlc nix expression](https://github.com/gpyh/yarn/blob/master/pkgs/wlc/default.nix)  
 [sway nix expression](https://github.com/gpyh/yarn/blob/master/pkgs/sway/default.nix) 
+
+## Gentoo
+
+https://github.com/zetok/zetok-overlay/
+
+## openSUSE
+
+https://build.opensuse.org/project/show/X11:Wayland
+
+## Void
+
+https://wiki.voidlinux.eu/Sway
