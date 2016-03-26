@@ -24,3 +24,8 @@ https://build.opensuse.org/project/show/X11:Wayland
 ## Void
 
 https://wiki.voidlinux.eu/Sway
+
+## Arch
+Use the AUR:
+[Release](https://aur.archlinux.org/packages/sway),
+[Git](https://aur.archlinux.org/packages/sway-git)
