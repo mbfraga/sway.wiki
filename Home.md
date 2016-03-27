@@ -85,7 +85,7 @@ Run `swaymsg -t get_inputs` to find the name of the input device that you want t
 ```
 input <device name> {
     tap enabled
-    natural_scrolling disabled
+    natural_scroll disabled
     dwt enabled
 }
 ```
