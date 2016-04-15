@@ -30,7 +30,7 @@ Finally, we can install sway itself.
 
 ````
 sudo apt-get install libpcre3 libpcre3-dev libcairo2 libcairo2-dev libpango1.0-0 libpango1.0-dev asciidoc libjson-c2 libjson-c-dev
-git clone git@github.com:SirCmpwn/sway.git
+git clone https://github.com/SirCmpwn/sway.git
 cd sway/
 mkdir build
 cd build
