@@ -22,9 +22,9 @@ mkdir target
 cd target
 cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/ ..
 make
-make install
+sudo make install
 ````
-Note: lib-xcb-emwh-dev is not included as a dependency in the install script, but I found that CMake refused to generate the necessary files without it.
+Note: libxcb-emwh-dev is not included as a dependency in the install script, but I found that CMake refused to generate the necessary files without it. On Debian Stretch systems, substitute `libinput10` for `libinput5`.
 
 Finally, we can install sway itself.
 
