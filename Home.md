@@ -70,11 +70,8 @@ See output configuration options in `man 5 sway`. tl;dr: `output HDMI-A-1 bg ~/w
 
 Read `man swaygrab`.
 
-### How do I change my mouse?
-
-Consult the [XDG Specification](https://wiki.archlinux.org/index.php/Cursor_themes#XDG_specification) on the ArchWiki for instructions.
-
 ### How do I configure swaybar?
+
 Add a `bar` section to your config:
 ```shell
 # swaybar
