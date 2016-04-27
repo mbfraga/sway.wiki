@@ -104,6 +104,10 @@ Try one of the following:
 * Patch the application to remove decorations. See [gtk_window_set_decorated](https://developer.gnome.org/gtk3/stable/GtkWindow.html#gtk-window-set-decorated)
 * Make an upstream pull-request, that makes decorations optional at runtime.
 
+#### Blank window in Java application.
+
+* Try to set `_JAVA_AWT_WM_NONREPARENTING=1` in your environment. [Source](https://github.com/SirCmpwn/sway/issues/595)
+
 ### Build sway against local wlc
 
 * Build wlc as described [here](https://github.com/Cloudef/wlc#building)
