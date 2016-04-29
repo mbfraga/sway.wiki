@@ -28,7 +28,6 @@ https://wiki.voidlinux.eu/Sway
 ## Arch
 Stable releases are now in [community](https://www.archlinux.org/packages/community/x86_64/sway/)
 
-You can install the development version from the [AUR](https://aur.archlinux.org/packages/sway)
-[Git](https://aur.archlinux.org/packages/sway-git)
+You can install the development version from the [AUR](https://aur.archlinux.org/packages/sway-git)
 
 See [Arch Linux wiki](https://wiki.archlinux.org/index.php/Sway) for more info.
