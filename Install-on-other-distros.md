@@ -15,7 +15,26 @@ Sway will only be pushed to nixpkgs when done. Until then, you can still compile
 
 ## Gentoo
 
-https://github.com/zetok/zetok-overlay/
+Both live/-9999 (latest git version) and latest stable version are available from the TAJJADA overlay (layman):
+
+```
+layman -a TAJJADA
+```
+
+to add the overlay, followed by:
+
+```
+emerge sway
+```
+
+or, to get the latest development version from git:
+
+```
+emerge '=x11-wm/sway-9999'
+```
+Other ebuilds are also available in these overlays:
+* https://github.com/zetok/zetok-overlay/
+* maxik-overlay (layman)
 
 ## openSUSE
 
