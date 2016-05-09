@@ -50,3 +50,24 @@ Stable releases are now in [community](https://www.archlinux.org/packages/commun
 You can install the development version from the [AUR](https://aur.archlinux.org/packages/sway-git)
 
 See [Arch Linux wiki](https://wiki.archlinux.org/index.php/Sway) for more info.
+
+## Fedora
+The latest stable version is available in Fedora copr.
+
+Enable the repository via `dnf`:
+
+```
+dnf copr enable nrechn/Sway
+```
+
+Update repository:
+
+```
+dnf update
+```
+
+Install Sway:
+
+```
+dnf install sway
+```
