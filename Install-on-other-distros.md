@@ -15,7 +15,7 @@ Sway will only be pushed to nixpkgs when done. Until then, you can still compile
 
 ## Gentoo
 
-Both live/-9999 (latest git version) and latest stable version are in Portage:
+Both live/-9999 (latest git version) and latest stable version are now available in Portage:
 
 To installed the latest released version use:
 ```
@@ -28,7 +28,6 @@ emerge '=dev-libs/sway-9999'
 ```
 
 Other ebuilds are also available in these overlays:
-* TAJJADA (layman)
 * https://github.com/zetok/zetok-overlay/
 * maxik-overlay (layman)
 
