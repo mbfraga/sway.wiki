@@ -62,6 +62,10 @@ export XKB_DEFAULT_OPTIONS=grp:alt_shift_toggle
 sway
 ```
 
+### How do I set the keyboard repeat delay and rate?
+
+Set the environment variables ```WLC_REPEAT_DELAY```/```WLC_REPEAT_RATE``` to the delay/rate in milliseconds before starting sway.
+
 ### How do I set my wallpaper? feh doesn't work!
 
 See output configuration options in `man 5 sway`. tl;dr: `output HDMI-A-1 bg ~/wallpaper.png stretch`
