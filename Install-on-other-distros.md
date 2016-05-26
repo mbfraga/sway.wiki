@@ -33,7 +33,11 @@ Other ebuilds are also available in these overlays:
 
 ## openSUSE
 
-https://build.opensuse.org/project/show/X11:Wayland
+Sway releases are pushed to openSUSE Tumbleweed so you can just install it with:
+```
+zypper install sway
+```
+For other openSUSE distributions use http://software.opensuse.org/download.html?project=X11:Wayland&package=sway
 
 ## Void
 
