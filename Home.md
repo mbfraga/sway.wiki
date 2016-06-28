@@ -6,7 +6,7 @@ Several [i3](https://i3wm.org/) features [remain to be implemented](https://gith
 
 * Runs natively on [Wayland](https://wayland.freedesktop.org/) (duh)
 * You can use your `floating_modifier` to resize and move tiled windows
-* The features of tNonehe i3-gaps patches are supported on sway
+* Sway includes the features of the i3-gaps patches
 * Sway handles things like output configuration (rather than something like xrandr)
 * Sway supports multiple non-modifier keys when assigning key bindings
 * The default keybindings in Sway are different from those in i3. Read your sway config to learn them, or copy over your i3 config to use what you're used to.
