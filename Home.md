@@ -6,7 +6,7 @@ Several [i3](https://i3wm.org/) features [remain to be implemented](https://gith
 
 * Runs natively on [Wayland](https://wayland.freedesktop.org/) (duh)
 * You can use your `floating_modifier` to resize and move tiled windows
-* The features of the i3-gaps patches are supported on sway
+* The features of tNonehe i3-gaps patches are supported on sway
 * Sway handles things like output configuration (rather than something like xrandr)
 * Sway supports multiple non-modifier keys when assigning key bindings
 * The default keybindings in Sway are different from those in i3. Read your sway config to learn them, or copy over your i3 config to use what you're used to.
@@ -47,9 +47,9 @@ If you have several displays, you can configure them in your sway config file us
 
 Are you trying to run x applications? You probably don't have [xwayland](https://wayland.freedesktop.org/xserver.html) installed. Consult your distribution's documentation for instructions on installing xwayland.
 
-### None of my keyboard shortcuts work!
+### Why don't any of my keyboard shortcuts work?
 
-Are you running sway on top of X11, with i3 already running? i3 will intercept any key presses that would otherwise be sent to sway, and if you use the exact same key bindings then sway will never get any of them.
+If you running sway on top of X11, with i3 running, i3 will intercept any key presses that would otherwise be sent to sway. If you use the exact same key bindings then sway will never receive them.
 
 ### Why is my keyboard layout wrong?
 
