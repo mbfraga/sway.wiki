@@ -2,7 +2,7 @@ Sway wiki. Work in progress. Contribute improvements, please.
 
 ## Differences from i3
 
-Several i3 features [remain to be implemented](https://github.com/SirCmpwn/sway/issues/2).
+Several [i3](https://i3wm.org/) features [remain to be implemented](https://github.com/SirCmpwn/sway/issues/2).
 
 * Runs on [Wayland](https://wayland.freedesktop.org/) (duh)
 * You can use your `floating_modifier` to resize and move tiled windows
