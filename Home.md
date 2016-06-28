@@ -20,9 +20,9 @@ Several [i3](https://i3wm.org/) features [remain to be implemented](https://gith
 
 Update both sway and wlc and then try again. Look through [known issues](https://github.com/SirCmpwn/sway/issues) in sway. Look through [known issues](https://github.com/Cloudef/wlc/issues) in wlc. Did you read the man pages? We ship detailed man pages, start with `man sway`. Read your config file, too. And read the log.
 
-### Insert any question here, and I use Nvidia
+### I use Nvidia
 
-You have to use Nouveau.
+You must use the open source [Nouveau](https://nouveau.freedesktop.org/) drivers; Nvidia's proprietary binary drivers are not supported.
 
 ### Enable logging
 
