@@ -45,7 +45,7 @@ If you have several displays, you can configure them in your sway config file us
 
 ### Why can't I run anything?
 
-Are you trying to run x applications? You probably don't have xwayland installed.
+Are you trying to run x applications? You probably don't have [xwayland](https://wayland.freedesktop.org/xserver.html) installed. Consult your distribution's documentation for instructions on installing xwayland.
 
 ### None of my keyboard shortcuts work!
 
