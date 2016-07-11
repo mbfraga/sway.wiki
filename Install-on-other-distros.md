@@ -28,7 +28,6 @@ emerge '=dev-libs/sway-9999'
 ```
 
 Other ebuilds are also available in these overlays:
-* https://github.com/zetok/zetok-overlay/
 * maxik-overlay (layman)
 
 ## openSUSE
