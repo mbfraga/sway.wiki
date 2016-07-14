@@ -194,7 +194,7 @@ Exec = /usr/bin/chmod +s /usr/bin/sway
 
 ### How do I configure urxvt transparency?
 
-urxvt transparency requires "real transparency" settings. Add this to your `.Xresources` and reload via `xrdb ~.Xresources`:
+urxvt transparency requires "real transparency" settings. Add this to your `.Xresources` and reload via `xrdb ~/.Xresources`:
 ```
 URxvt*depth: 32
 URxvt*background: rgba:0000/0000/0200/c800
