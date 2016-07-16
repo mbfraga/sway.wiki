@@ -7,11 +7,10 @@
 
 ## NixOs
 
-Full Wayland support in NixOs is currently a work in progress.
-Sway will only be pushed to nixpkgs when done. Until then, you can still compile it and use it using those nix expressions:
-
-[wlc nix expression](https://github.com/gpyh/yarn/blob/master/pkgs/wlc/default.nix)  
-[sway nix expression](https://github.com/gpyh/yarn/blob/master/pkgs/sway/default.nix) 
+Sway is in nixpkgs, and can be downloaded using 
+```
+nix-env -i sway-git
+```
 
 ## Gentoo
 
