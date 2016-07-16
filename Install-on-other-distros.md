@@ -11,6 +11,11 @@ Sway is in nixpkgs, and can be downloaded using
 ```
 nix-env -i sway-git
 ```
+or
+```
+nix-env -i sway
+```
+if you're using the unstable channel. 
 
 ## Gentoo
 
