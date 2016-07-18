@@ -13,9 +13,9 @@ Several [i3](https://i3wm.org/) features [remain to be implemented](https://gith
 * Sway handles your wallpaper
 * Sway handles input configuration (man sway-input)
 * Sway is documented through man pages, rather than the website
-* A few i3 commands only make sense on X11 and aren't present in sway.
-* You may occasionally run into minor inconsistencies between sway syntax and i3 syntax. Just tweak your commands to be a bit more explicit if necessary.
-* i3lock forks into the background when run. For swaylock, this behavior has to be explicitly requested via `-f`.
+* A few i3 commands only make sense on X11 and aren't present in sway
+* You may occasionally run into minor inconsistencies between sway syntax and i3 syntax. Just tweak your commands to be a bit more explicit if necessary
+* i3lock forks into the background when run. For swaylock, this behavior has to be explicitly requested via `-f`
 
 ## FAQ
 
