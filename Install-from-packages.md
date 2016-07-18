@@ -2,6 +2,8 @@
 
 ## Supported packages
 
+These packages are supported by their downstream distributions.
+
 ### Arch
 
 Stable releases are now in [community](https://www.archlinux.org/packages/community/x86_64/sway/)
