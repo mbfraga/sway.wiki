@@ -1,4 +1,4 @@
-Sway wiki. Work in progress. Contribute improvements, please.
+Sway wiki. Contribute improvements, please.
 
 ## Differences from i3
 
