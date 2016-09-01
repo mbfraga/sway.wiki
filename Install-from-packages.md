@@ -62,7 +62,7 @@ zypper install sway
 ```
 For other openSUSE distributions use http://software.opensuse.org/download.html?project=X11:Wayland&package=sway
 
-## Unofficial packages
+## Unsupported packages
 
 **Carefully read any scripts before using them to install sway.**
 
