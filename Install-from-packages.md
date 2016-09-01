@@ -29,6 +29,16 @@ emerge '=dev-libs/sway-9999'
 Other ebuilds are also available in these overlays:
 * maxik-overlay (layman)
 
+### Fedora
+
+The latest stable version is available in [Fedora](https://apps.fedoraproject.org/packages/sway).
+
+To install Sway:
+
+```
+dnf install sway
+```
+
 ### NixOs
 
 Sway is in [nixpkgs](https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/window-managers/sway), and can be installed locally using 
@@ -64,25 +74,3 @@ For other openSUSE distributions use http://software.opensuse.org/download.html?
 ### Void
 
 See https://wiki.voidlinux.eu/Sway
-
-### Fedora
-
-The latest stable version is available in Fedora copr.
-
-Enable the repository via `dnf`:
-
-```
-dnf copr enable nrechn/Sway
-```
-
-Update repository:
-
-```
-dnf update
-```
-
-Install Sway:
-
-```
-dnf install sway
-```
