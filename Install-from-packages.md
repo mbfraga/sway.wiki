@@ -12,6 +12,16 @@ You can install the development version from the [AUR](https://aur.archlinux.org
 
 See [Arch Linux wiki](https://wiki.archlinux.org/index.php/Sway) for more info.
 
+### Fedora
+
+The latest stable version is available in [Fedora](https://apps.fedoraproject.org/packages/sway).
+
+To install Sway:
+
+```
+dnf install sway
+```
+
 ### Gentoo
 
 Both live/-9999 (latest git version) and latest stable version are now [available in Portage](https://packages.gentoo.org/packages/dev-libs/sway):
@@ -28,16 +38,6 @@ emerge '=dev-libs/sway-9999'
 
 Other ebuilds are also available in these overlays:
 * maxik-overlay (layman)
-
-### Fedora
-
-The latest stable version is available in [Fedora](https://apps.fedoraproject.org/packages/sway).
-
-To install Sway:
-
-```
-dnf install sway
-```
 
 ### NixOs
 
