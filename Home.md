@@ -49,7 +49,7 @@ xrandr should not be used for sway. Check the man page for sway.
 
 Rotation is not currently supported. This needs to be implemented in WLC. See https://github.com/Cloudef/wlc/issues/86.
 
-### Configure multihead
+#### Configure multihead
 
 If you have several displays, you can configure them in your sway config file using the `output` command. `man 5 sway` and look for `output`.
 
@@ -86,7 +86,7 @@ input <device name> {
 See `man sway-input` for all available options.
 
 
-#### Set Wallpaper
+### Set Wallpaper
 
 Feh and similar tools are not needed, sway handles wallpapers.
 See output configuration options in `man 5 sway`. tl;dr: `output HDMI-A-1 bg ~/wallpaper.png stretch`
