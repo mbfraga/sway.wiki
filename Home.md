@@ -2,7 +2,6 @@ Sway Wiki. Contribute improvements, please.
 
 ## Differences from i3
 
-
 Several [i3](https://i3wm.org/) features [remain to be implemented](https://github.com/SirCmpwn/sway/issues/2).
 
 * Runs natively on [Wayland](https://wayland.freedesktop.org/) (duh)
@@ -18,9 +17,13 @@ Several [i3](https://i3wm.org/) features [remain to be implemented](https://gith
 * You may occasionally run into minor inconsistencies between sway syntax and i3 syntax. Just tweak your commands to be a bit more explicit if necessary
 * i3lock forks into the background when run. For swaylock, this behavior has to be explicitly requested via `-f`
 
+
 ## Before installing
 
-### Nvidia
+
+### Nvidia users
+
+You must use the open source [Nouveau](https://nouveau.freedesktop.org/) drivers; Nvidia's proprietary binary drivers are not supported.
 
 
 ## Configure sway
@@ -32,6 +35,7 @@ $EDITOR ~/.config/sway/config
 ```
 Read `man 5 sway` for more information about the config.
 
+
 ### Display configuration
 
 #### xrandr
@@ -40,11 +44,10 @@ xrandr should not be used for sway. Check the man page for sway.
 
 `man 5 sway` and look for the `output` commands.
 
+
 #### Rotate display
 
 Rotation is not currently supported. This needs to be implemented in WLC. See https://github.com/Cloudef/wlc/issues/86.
-
-
 
 ### Configure multihead
 
@@ -69,6 +72,7 @@ sway
 
 Set the environment variables ```WLC_REPEAT_DELAY```/```WLC_REPEAT_RATE``` to the delay/rate in milliseconds before starting sway.
 
+
 #### Configure touchpad (and other input devices)
 
 Run `swaymsg -t get_inputs` to find the name of the input device that you want to configure, then add an `input` section to your config. Example config:
@@ -86,6 +90,7 @@ See `man sway-input` for all available options.
 
 Feh and similar tools are not needed, sway handles wallpapers.
 See output configuration options in `man 5 sway`. tl;dr: `output HDMI-A-1 bg ~/wallpaper.png stretch`
+
 
 ### Configure swaybar
 
@@ -152,8 +157,6 @@ Alternatively, you could omit the `ck-launch-session` part.
 
 
 
-
-
 ## Troubleshooting
 
 ### Enable Logging
@@ -162,12 +165,17 @@ Alternatively, you could omit the `ck-launch-session` part.
 
 Upload this file to a pastebin and include it in bug reports, requests for support, etc.
 
+
 ### I just installed Sway. I can move my mouse cursor but my keyboard does not
 work.
+
+Are you pressing keys that are bound to do anything? **Read the [config file](https://github.com/SirCmpwn/sway/blob/master/config).** If `$mod+Return` is bound to `exec urxvt` (which it is by default) - do you have Urxvt installed? Try `$mod+2` or `$mod+8` - does it switch workspaces?
+
 
 ### I can't run anything.
 
 Are you trying to run x applications? You probably don't have [xwayland](https://wayland.freedesktop.org/xserver.html) installed. Consult your distribution's documentation for instructions on installing xwayland.
+
 
 ### My keyboard shortcuts does not work.
 
@@ -185,6 +193,7 @@ You can still apply the patch manually though:
 $ wget 'https://patch-diff.githubusercontent.com/raw/i3/i3/pull/2265.patch'
 $ sudo patch -p0 /usr/bin/i3-dmenu-desktop < 2265.patch
 
+
 ### My favorite application isn't displayed right, how can I fix this?
 
 #### X-applications
@@ -197,21 +206,28 @@ Try one of the following:
 * Patch the application to remove decorations. See [gtk_window_set_decorated](https://developer.gnome.org/gtk3/stable/GtkWindow.html#gtk-window-set-decorated)
 * Make an upstream pull-request, that makes decorations optional at runtime.
 
+
 #### Disabling client-side Qt decorations
+
 Qt currently defaults to using the X11 backend instead of its native Wayland backend. To use the Wayland backend, set `QT_QPA_PLATFORM=wayland`. Then Qt will also draw client-side decorations for all windows, to disable this, set `QT_WAYLAND_DISABLE_WINDOWDECORATION="1"`
 
+
 #### Window rules to adjust sway's borders
+
 If you want to use a particular application's built-in window decorations over the sway borders, you can write a rule like this in your config:
 
     for_window [id="nautilus"] border none
+
 
 #### Blank window in Java application.
 
 * Try to set `_JAVA_AWT_WM_NONREPARENTING=1` in your environment. [Source](https://github.com/SirCmpwn/sway/issues/595)
 
+
 ### I run an [Arch Linux based distribution without systemd.](https://wiki.parabola.nu/OpenRC) and sway does not start.
 
 Use the hook files provided [here](https://github.com/SirCmpwn/sway/wiki/Sway-without-systemd-on-Arch-Linux).
+
 
 ### I have a multi-gpu setup (like intel+nvidia or intel+amd) and sway does not start
 
